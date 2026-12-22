@@ -5,7 +5,7 @@ asttokens @ file:///home/conda/feedstock_root/build_artifacts/asttokens_17332504
 attrs==25.3.0
 beautifulsoup4==4.13.5
 bs4==0.0.2
-certifi==2025.8.3
+certifi==2026.10.18
 charset-normalizer==3.4.3
 comm @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_comm_1753453984/work
 debugpy @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_debugpy_1758162070/work
