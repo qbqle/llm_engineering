@@ -1,5 +1,5 @@
 annotated-types==0.7.0
-anyio==4.10.0
+anyio==4.14.2
 appnope @ file:///home/conda/feedstock_root/build_artifacts/appnope_1733332318622/work
 asttokens @ file:///home/conda/feedstock_root/build_artifacts/asttokens_1733250440834/work
 attrs==25.3.0
